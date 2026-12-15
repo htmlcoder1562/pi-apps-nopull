@@ -108,7 +108,7 @@ list_files() { #list all files on pi-apps with relative paths - both on main dir
   if [ ! -d "${DIRECTORY}/update" ];then
     error "${DIRECTORY}/update does not exist. Most likely there is no Internet connection."
   fi
-  
+  mv ~/pi-apps/update/pi-apps-nopull ~/pi-apps/update/pi-apps -r
   #list all files in update folder
   cd "${DIRECTORY}/update/pi-apps" || error "Failed to enter update directory!"
   local updatefiles="$(find . -type f | cut -c 3- | grep -v '^\.git/\|^apps/\|^data/')"
