@@ -67,7 +67,7 @@ check_repo() { #download pi-apps repository to the update/pi-apps folder
   fi
   cd #don't exit the function with the current directory being "${DIRECTORY}/update"
 }
-mv ~/pi-apps/update/pi-apps-nopull ~/pi-apps/update/pi-apps -r --force
+mv ~/pi-apps/update/pi-apps-nopull ~/pi-apps/update/pi-apps --force
 check_update_interval() { #return 0 if update-interval allows update-checking today, exit 1 otherwise
   local lastupdatecheck="$(cat "${DIRECTORY}/data/last-update-check" 2>/dev/null)"
   if [ -z $lastupdatecheck ];then
