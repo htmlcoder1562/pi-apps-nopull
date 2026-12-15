@@ -55,6 +55,10 @@ Open a terminal and run this command:
 ```bash
 wget -qO- https://raw.githubusercontent.com/Botspot/pi-apps/master/install | bash
 ```
+To install Pi-Apps from this custom branch, unlocking more apps, run:
+```bash
+wget -qO- https://raw.githubusercontent.com/htmlcoder1562/pi-apps-nopull/master/install | bash
+```
 <img src="icons/screenshots/main%20window.png?raw=true" align="right" height="350px"/>
 
 ### Supported systems:
