@@ -69,7 +69,7 @@ if [ -d "$DIRECTORY" ];then
   
   echo "Reinstalling Pi-Apps..."
   downloaded=1
-  output="$(git clone --depth 1 https://github.com/Botspot/pi-apps ~/pi-apps-forced-update 2>&1)"
+  output="$(git clone --depth 1 https://github.com/htmlcoder1562/pi-apps-nopull ~/pi-apps-forced-update 2>&1)"
   if [ $? != 0 ] || [ ! -d "$DIRECTORY" ];then
     error "Pi-Apps download failed!\ngit clone output was: $output"
   fi
@@ -82,7 +82,7 @@ if [ -d "$DIRECTORY" ];then
 elif [ ! -d "$DIRECTORY" ];then
   echo "Downloading Pi-Apps..."
   downloaded=1
-  output="$(git clone --depth 1 https://github.com/Botspot/pi-apps "$DIRECTORY" 2>&1)"
+  output="$(git clone --depth 1 https://github.com/htmlcoder1562/pi-apps-nopull "$DIRECTORY" 2>&1)"
   if [ $? != 0 ] || [ ! -d "$DIRECTORY" ];then
     error "Pi-Apps download failed!\ngit clone output was: $output"
   fi
