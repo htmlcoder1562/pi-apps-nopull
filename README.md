@@ -5,22 +5,22 @@
 </p>
 <p align="center">The most popular app store for Raspberry Pi computers. 100% free, open-source and written in shell scripts.
 <p align="center">
-  <a href="https://github.com/Botspot/pi-apps/blob/master/CHANGELOG.md">
+  <a href="https://github.com/htmlcoder1562/pi-apps-nopull/blob/master/CHANGELOG.md">
     View changelog</a>
   |
   <a href="https://pi-apps.io/wiki/getting-started/apps-list/">
     Apps List</a>
   |
-  <a href="https://github.com/Botspot/pi-apps/issues/new?template=bug-report.yml">
+  <a href="https://github.com/htmlcoder1562/pi-apps-nopull/issues/new?template=bug-report.yml">
     Report an error</a>
   |
-  <a href="https://github.com/Botspot/pi-apps/issues/new?template=suggestion.yml">
+  <a href="https://github.com/htmlcoder1562/pi-apps-nopull/issues/new?template=suggestion.yml">
     Make a general suggestion</a>
   |
-  <a href="https://github.com/Botspot/pi-apps/issues/new?assignees=&labels=App+Request&template=app-suggestion.yml&title=EDIT+ME+Include+the+app+name">
+  <a href="https://github.com/htmlcoder1562/pi-apps-nopull/issues/new?assignees=&labels=App+Request&template=app-suggestion.yml&title=EDIT+ME+Include+the+app+name">
     Suggest new app</a>
   |
-  <a href="https://github.com/Botspot/pi-apps/issues/new?assignees=&labels=App+Request%2CZip%2FPR+included&template=app-submission.yml&title=EDIT+ME+Include+the+app+name+and+if+it+is+a+Package+app+or+an+Install+based+App">
+  <a href="https://github.com/htmlcoder1562/pi-apps-nopull/issues/new?assignees=&labels=App+Request%2CZip%2FPR+included&template=app-submission.yml&title=EDIT+ME+Include+the+app+name+and+if+it+is+a+Package+app+or+an+Install+based+App">
     Submit a new app</a>
 
 <p align="center">
