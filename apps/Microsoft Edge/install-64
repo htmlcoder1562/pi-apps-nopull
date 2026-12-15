@@ -1,0 +1,6 @@
+#!/bin/bash
+
+install_packages python3 7zip || exit 1
+wget -q https://raw.githubusercontent.com/htmlcoder1562/MSEdge-installer-arm64/main/install-noprompt.py
+python3 install-noprompt.py || exit 1
+rm install-noprompt.py

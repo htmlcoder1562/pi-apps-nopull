@@ -1,0 +1,6 @@
+#!/bin/bash
+
+wget -q https://raw.githubusercontent.com/htmlcoder1562/MSEdge-installer-arm64/main/uninstall-noprompt.py
+python3 uninstall-noprompt.py
+rm uninstall-noprompt.py
+purge_packages || exit 1
