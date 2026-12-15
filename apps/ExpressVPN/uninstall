@@ -1,0 +1,4 @@
+#!/bin/bash
+
+rm ~/pi-apps/apps/ExpressVPN/expressvpn-linux-universal-14.4.0.17595_release.run
+/opt/expressvpn/bin/expressvpn-uninstall.sh
