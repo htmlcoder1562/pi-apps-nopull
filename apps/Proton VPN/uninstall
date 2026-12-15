@@ -1,0 +1,5 @@
+#!/bin/bash
+
+protonvpn config set kill-switch off
+purge_packages || exit 1
+sudo apt update
