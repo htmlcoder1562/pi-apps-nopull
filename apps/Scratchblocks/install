@@ -1,0 +1,33 @@
+#!/bin/bash
+
+install_packages git python3 chromium
+
+# Download repo
+git clone https://github.com/scratchblocks/scratchblocks.github.io ~/.scratchblocks
+# Create executable
+echo "python3 -m http.server -b 127.0.0.1 1574 -d ~/.scratchblocks" > ~/.scratchblocks/scratchblocks
+
+# Copy picture
+cp ~/pi-apps/apps/Scratchblocks/icon-64.png ~/.scratchblocks/icon.png
+# Create desktop file
+tee ~/.config/autostart/scratchblocks.desktop <<END
+[Desktop Entry]
+Name=Scratchblocks service
+Exec=${HOME}/.scratchblocks/scratchblocks
+Terminal=false
+Type=Application
+X-GNOME-Autostart-enabled=true
+END
+tee ~/.local/share/applications/scratchblocks.desktop <<END
+[Desktop Entry]
+Name=Scratchblocks
+Exec=chromium --app="http://localhost:1574"
+Icon=${HOME}/.scratchblocks/icon.png
+Terminal=false
+Type=Application
+Categories=Graphics;
+END
+
+echo -e "\033[0;32mInstalled! To finish installation, please reboot.\033[0m"
+echo "Waiting 10 seconds."
+sleep 10

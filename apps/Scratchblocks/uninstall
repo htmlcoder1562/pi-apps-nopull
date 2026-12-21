@@ -1,0 +1,11 @@
+#!/bin/bash
+
+rm ~/.scratchblocks -r --force
+rm ~/.config/autostart/scratchblocks.desktop
+rm ~/.local/share/applications/scratchblocks.desktop
+
+purge_packages || exit 1
+
+echo -e "\033[0;32mUninstalled. To finish, please reboot.\033[0m"
+echo "Waiting 5 seconds."
+sleep 5
