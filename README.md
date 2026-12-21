@@ -59,6 +59,7 @@ To install Pi-Apps from this custom branch, unlocking more apps, run:
 ```bash
 wget -qO- https://raw.githubusercontent.com/htmlcoder1562/pi-apps-nopull/master/install | bash
 ```
+Additional apps in this repo: DosBox-X, VLC, Microsoft Edge, ExpressVPN, ProtonVPN, Parental Controls, and more!
 <img src="icons/screenshots/main%20window.png?raw=true" align="right" height="350px"/>
 
 ### Supported systems:
