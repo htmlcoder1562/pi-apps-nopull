@@ -31,8 +31,14 @@
     <a href="https://github.com/Botspot/pi-apps/issues?q=is%3Aopen+is%3Aissue+label%3Abug"><img src="https://img.shields.io/github/issues/Botspot/pi-apps/bug?color=red&label=bugs"></a>
     <a href="https://github.com/Botspot/pi-apps/issues?q=is%3Aopen+is%3Aissue+label%3A%22App+Request%22"><img src="https://img.shields.io/github/issues/Botspot/pi-apps/App%20Request?color=Green&label=app%20requests"></a>
     <a href="https://github.com/Botspot/pi-apps/blob/master/COPYING"><img src="https://img.shields.io/github/license/Botspot/pi-apps" alt="license"></a>
-    <a href="https://discord.gg/RXSTvaUvuu"><img src="https://img.shields.io/discord/770629697909424159.svg?color=7289da&label=Discord%20server&logo=discord" alt="Join the Discord server"></a>
-
+    <a href="https://discord.gg/RXSTvaUvuu"><img src="https://img.shields.io/discord/770629697909424159.svg?color=7289da&label=Discord%20server&logo=discord" alt="Join the Discord server"></a><br/><br/>
+    This fork's stats:<br/>
+    <a href="https://github.com/htmlcoder1562/pi-apps-nopull/stargazers"><img src="https://img.shields.io/github/stars/htmlcoder1562/pi-apps-nopull" alt="stars"></a>
+    <a href="https://github.com/htmlcoder1562/pi-apps-nopull/network/members"><img src="https://img.shields.io/github/forks/htmlcoder1562/pi-apps-nopull" alt="forks"></a>
+    <a href="https://github.com/htmlcoder1562/pi-apps-nopull/graphs/contributors"><img src="https://img.shields.io/github/contributors/htmlcoder1562/pi-apps-nopull" alt="contributors"></a>
+    <a href="https://github.com/htmlcoder1562/pi-apps-nopull/pulls"><img src="https://img.shields.io/github/issues-pr/htmlcoder1562/pi-apps-nopull" alt="prs"></a>
+    <a href="https://github.com/htmlcoder1562/pi-apps-nopull/issues?q=is%3Aopen+is%3Aissue+label%3Abug"><img src="https://img.shields.io/github/issues/htmlcoder1562/pi-apps-nopull/bug?color=red&label=bugs"></a>
+    <a href="https://github.com/htmlcoder1562/pi-apps-nopull/issues?q=is%3Aopen+is%3Aissue+label%3A%22App+Request%22"><img src="https://img.shields.io/github/issues/htmlcoder1562/pi-apps-nopull/App%20Request?color=Green&label=app%20requests"></a>
 <p align="center"><strong>Made with &#10084; by <a href="https://github.com/Botspot">Botspot</a></strong>, <strong><a href="https://github.com/theofficialgman">theofficialgman</a></strong>, and <a href="https://github.com/Botspot/pi-apps/graphs/contributors">contributors</a>
 
 <p align="center">
